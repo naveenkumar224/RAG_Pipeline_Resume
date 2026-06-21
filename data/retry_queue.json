@@ -1,0 +1,51 @@
+[
+  {
+    "id": "1780163610654-sjrrky",
+    "filePath": "Resumes\\Naukri_Deepika[Fresher].pdf",
+    "attempts": 1,
+    "lastError": "Mistral embedding request failed: 429 Too Many Requests - {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+    "nextAttemptAt": 1780163670654
+  },
+  {
+    "id": "1780163614386-1l22ut",
+    "filePath": "Resumes\\Naukri_DharshiniKasirajan[0y_6m].pdf",
+    "attempts": 1,
+    "lastError": "Mistral embedding request failed: 429 Too Many Requests - {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+    "nextAttemptAt": 1780163674386
+  },
+  {
+    "id": "1780163618222-j6qixc",
+    "filePath": "Resumes\\Naukri_DineshKumarP[6y_0m].pdf",
+    "attempts": 1,
+    "lastError": "Mistral embedding request failed: 429 Too Many Requests - {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+    "nextAttemptAt": 1780163678222
+  },
+  {
+    "id": "1780163622025-km80xx",
+    "filePath": "Resumes\\Naukri_DineshKumar[0y_0m].pdf",
+    "attempts": 1,
+    "lastError": "Mistral embedding request failed: 429 Too Many Requests - {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+    "nextAttemptAt": 1780163682025
+  },
+  {
+    "id": "1780163625833-tej91s",
+    "filePath": "Resumes\\Naukri_DivakarB[1y_0m].pdf",
+    "attempts": 1,
+    "lastError": "Mistral embedding request failed: 429 Too Many Requests - {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+    "nextAttemptAt": 1780163685833
+  },
+  {
+    "id": "1780163629977-6q9eek",
+    "filePath": "Resumes\\Naukri_GanesanM[6y_6m].pdf",
+    "attempts": 1,
+    "lastError": "Mistral embedding request failed: 429 Too Many Requests - {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+    "nextAttemptAt": 1780163689977
+  },
+  {
+    "id": "1780163633905-xrb69j",
+    "filePath": "Resumes\\Naukri_Gayathrihemachandran[0y_0m] (1).pdf",
+    "attempts": 1,
+    "lastError": "Mistral embedding request failed: 429 Too Many Requests - {\"object\":\"error\",\"message\":\"Rate limit exceeded\",\"type\":\"rate_limited\",\"param\":null,\"code\":\"1300\",\"raw_status_code\":429}",
+    "nextAttemptAt": 1780163693905
+  }
+]
